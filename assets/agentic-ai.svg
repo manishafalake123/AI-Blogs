@@ -1,0 +1,29 @@
+<svg width="800" height="480" viewBox="0 0 800 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="480" rx="36" fill="#07111F"/>
+  <circle cx="630" cy="120" r="150" fill="url(#paint0_radial)" fill-opacity="0.8"/>
+  <circle cx="200" cy="440" r="180" fill="url(#paint1_radial)" fill-opacity="0.8"/>
+  <rect x="118" y="116" width="560" height="232" rx="26" fill="#0E1B2B" stroke="#7BD7FF" stroke-opacity="0.5"/>
+  <rect x="154" y="156" width="178" height="138" rx="20" fill="#101F31" stroke="#8C7DFF" stroke-opacity="0.7"/>
+  <rect x="364" y="156" width="268" height="28" rx="14" fill="#162D46"/>
+  <rect x="364" y="202" width="206" height="20" rx="10" fill="#162D46"/>
+  <rect x="364" y="236" width="234" height="20" rx="10" fill="#162D46"/>
+  <rect x="364" y="270" width="172" height="20" rx="10" fill="#162D46"/>
+  <circle cx="198" cy="205" r="38" fill="url(#paint2_linear)"/>
+  <path d="M183 205L195 217L214 192" stroke="#031321" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M238 345C283 312 321 318 357 345" stroke="#5EF0C8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M420 332C455 296 504 289 553 338" stroke="#79D7FF" stroke-width="10" stroke-linecap="round"/>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(630 120) rotate(90) scale(150)">
+      <stop stop-color="#79D7FF"/>
+      <stop offset="1" stop-color="#79D7FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="paint1_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 440) rotate(90) scale(180)">
+      <stop stop-color="#8C7DFF"/>
+      <stop offset="1" stop-color="#8C7DFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paint2_linear" x1="160" y1="167" x2="238" y2="242" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#79D7FF"/>
+      <stop offset="1" stop-color="#5EF0C8"/>
+    </linearGradient>
+  </defs>
+</svg>

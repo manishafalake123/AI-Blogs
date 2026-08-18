@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agentic AI | AI Pulse</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container navbar">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">AI</span>
+          <span>AI Pulse</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html#featured">Featured</a>
+          <a href="index.html#insights">Insights</a>
+          <a href="article-mcp-servers.html">MCP</a>
+          <a href="article-langgraph.html">LangGraph</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="index.html#newsletter" class="btn">Subscribe</a>
+          <a href="article-langchain.html" class="btn btn-primary">Next read</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="article-page">
+      <div class="container article-shell">
+        <article class="article-panel">
+          <img src="assets/agentic-ai.svg" alt="Agentic AI illustration" />
+          <div class="meta">
+            <span class="pill">Agentic AI</span>
+            <span>June 2026</span>
+            <span>6 min read</span>
+          </div>
+          <h1>Designing reliable agentic AI workflows</h1>
+          <p>Agentic AI shifts the conversation from “can the model answer a question?” to “can the system safely execute a task and recover when conditions change?” That broader definition demands structure, observability, and thoughtful human checkpoints.</p>
+          <p>Modern teams are building agents that plan, reason, call tools, and adapt to new information. The key is not to hand over complete autonomy too early. The strongest systems pair action with review loops, clear constraints, and reliable contexts.</p>
+
+          <h2>What makes an agent useful</h2>
+          <p>Useful agentic systems rely on four patterns: explicit goals, well-defined tools, contextual memory, and fallback behavior. The goal keeps the system anchored. The tools ensure it can act on real data. Memory allows it to build continuity. Fallback paths stop the workflow from failing silently.</p>
+
+          <ul>
+            <li>Define a narrow task scope before expanding autonomy.</li>
+            <li>Route tool calls through controlled actions instead of freeform execution.</li>
+            <li>Capture reasoning traces and state transitions for debugging.</li>
+            <li>Introduce human review when business risk is high.</li>
+          </ul>
+
+          <h2>Why teams fail</h2>
+          <p>Too many systems fail because they look autonomous but are actually fragile. They lack clear edge cases, weak prompts, or inconsistent access to state. As the workflow grows, these gaps compound quickly.</p>
+          <p>The best developers treat agent design like product architecture. They instrument it, test it, and make sure every call can be explained and corrected.</p>
+        </article>
+
+        <aside class="side-stack">
+          <div class="sidebar-panel">
+            <h4>Key ideas</h4>
+            <ul>
+              <li>Task planning with bounded intent</li>
+              <li>Tool orchestration and validation</li>
+              <li>Memory-aware agent loops</li>
+              <li>Human approval checkpoints</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-panel">
+            <h4>Related reads</h4>
+            <ul>
+              <li><a href="article-mcp-servers.html">MCP servers</a></li>
+              <li><a href="article-langgraph.html">LangGraph</a></li>
+              <li><a href="article-langchain.html">LangChain</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 AI Pulse</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="article-mcp-servers.html">MCP</a>
+          <a href="article-langgraph.html">LangGraph</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const cursor = document.querySelector('.cursor');
+      document.addEventListener('mousemove', (event) => {
+        cursor.style.left = `${event.clientX}px`;
+        cursor.style.top = `${event.clientY}px`;
+      });
+      document.querySelectorAll('a, button').forEach((item) => {
+        item.addEventListener('mouseenter', () => cursor.classList.add('active'));
+        item.addEventListener('mouseleave', () => cursor.classList.remove('active'));
+      });
+    </script>
+  </body>
+</html>

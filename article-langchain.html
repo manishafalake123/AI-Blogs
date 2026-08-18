@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LangChain | AI Pulse</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container navbar">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">AI</span>
+          <span>AI Pulse</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html#featured">Featured</a>
+          <a href="index.html#insights">Insights</a>
+          <a href="article-agentic-ai.html">Agentic AI</a>
+          <a href="article-mcp-servers.html">MCP</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="index.html#newsletter" class="btn">Subscribe</a>
+          <a href="article-agentic-ai.html" class="btn btn-primary">Back to article</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="article-page">
+      <div class="container article-shell">
+        <article class="article-panel">
+          <img src="assets/langchain.svg" alt="LangChain illustration" />
+          <div class="meta">
+            <span class="pill">LangChain</span>
+            <span>August 2026</span>
+            <span>4 min read</span>
+          </div>
+          <h1>Practical LangChain patterns for production teams</h1>
+          <p>LangChain remains a useful framework for building application flows around LLMs, but the winning pattern is not merely chaining prompts. It is designing retrieval, memory, and tool orchestration with product constraints in mind.</p>
+          <p>Production teams often struggle with keeping context windows clean, prompt logic maintainable, and observability high. LangChain shines when it is treated as a modular system for composing capabilities instead of a plug-and-play shortcut.</p>
+
+          <h2>What matters in practice</h2>
+          <p>Focus on the system boundaries: document retrieval, prompt templates, tool use, and evaluation. This gives engineers both flexibility and structure. When flows are explicit, they become easier to test and easier to improve over time.</p>
+
+          <ul>
+            <li>Build reusable prompt templates with clear versions.</li>
+            <li>Evaluate output quality against user outcomes, not just model output.</li>
+            <li>Use retrieval strategies that match real context needs.</li>
+            <li>Keep memory features observable and limited by purpose.</li>
+          </ul>
+
+          <h2>Engineer for maintainability</h2>
+          <p>As product scope grows, AI stacks become harder to manage unless they stay modular. Strong design patterns improve not only performance but also the team’s ability to ship confidently over time.</p>
+        </article>
+
+        <aside class="side-stack">
+          <div class="sidebar-panel">
+            <h4>Key ideas</h4>
+            <ul>
+              <li>Modular prompt design</li>
+              <li>Retrieval-aware architecture</li>
+              <li>Memory control patterns</li>
+              <li>Evaluation-driven iteration</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-panel">
+            <h4>Related reads</h4>
+            <ul>
+              <li><a href="article-agentic-ai.html">Agentic AI</a></li>
+              <li><a href="article-mcp-servers.html">MCP servers</a></li>
+              <li><a href="article-langgraph.html">LangGraph</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 AI Pulse</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="article-agentic-ai.html">Agentic AI</a>
+          <a href="article-mcp-servers.html">MCP</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const cursor = document.querySelector('.cursor');
+      document.addEventListener('mousemove', (event) => {
+        cursor.style.left = `${event.clientX}px`;
+        cursor.style.top = `${event.clientY}px`;
+      });
+      document.querySelectorAll('a, button').forEach((item) => {
+        item.addEventListener('mouseenter', () => cursor.classList.add('active'));
+        item.addEventListener('mouseleave', () => cursor.classList.remove('active'));
+      });
+    </script>
+  </body>
+</html>

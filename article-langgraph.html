@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LangGraph | AI Pulse</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container navbar">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">AI</span>
+          <span>AI Pulse</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html#featured">Featured</a>
+          <a href="index.html#insights">Insights</a>
+          <a href="article-agentic-ai.html">Agentic AI</a>
+          <a href="article-mcp-servers.html">MCP</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="index.html#newsletter" class="btn">Subscribe</a>
+          <a href="article-langchain.html" class="btn btn-primary">Next read</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="article-page">
+      <div class="container article-shell">
+        <article class="article-panel">
+          <img src="assets/langgraph.svg" alt="LangGraph illustration" />
+          <div class="meta">
+            <span class="pill">LangGraph</span>
+            <span>August 2026</span>
+            <span>8 min read</span>
+          </div>
+          <h1>Orchestrating AI agents with LangGraph</h1>
+          <p>LangGraph gives teams a way to define AI workflows as graphs rather than as monolithic prompts. This is powerful because real-world tasks are rarely linear. They branch, loop, re-plan, and require state to hold across steps.</p>
+          <p>When an AI workflow becomes multi-step, the system needs explicit transitions. LangGraph makes those transitions visible and debuggable, which helps teams reason about failures and iterate faster.</p>
+
+          <h2>Why graphs help</h2>
+          <p>A graph model reveals how steps connect and how decisions affect the next phase. It gives teams a structured method for designing agent behavior, from retrieval to summarization to approval or escalation.</p>
+
+          <ul>
+            <li>Model workflows as transitions rather than one large prompt.</li>
+            <li>Capture conditional branches and retry points.</li>
+            <li>Persist state for long-running or asynchronous jobs.</li>
+            <li>Trace where a workflow failed and why.</li>
+          </ul>
+
+          <h2>Best practices</h2>
+          <p>Start with the simplest workflow that solves the real task, then add branching only where the task genuinely needs it. This keeps system behavior explainable. Good orchestration means cleaner debugging, stronger observability, and easier scaling.</p>
+        </article>
+
+        <aside class="side-stack">
+          <div class="sidebar-panel">
+            <h4>Key ideas</h4>
+            <ul>
+              <li>Graph-based orchestration</li>
+              <li>Stateful workflow design</li>
+              <li>Traceable AI execution</li>
+              <li>Resilient task branching</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-panel">
+            <h4>Related reads</h4>
+            <ul>
+              <li><a href="article-agentic-ai.html">Agentic AI</a></li>
+              <li><a href="article-mcp-servers.html">MCP servers</a></li>
+              <li><a href="article-langchain.html">LangChain</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 AI Pulse</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="article-agentic-ai.html">Agentic AI</a>
+          <a href="article-mcp-servers.html">MCP</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const cursor = document.querySelector('.cursor');
+      document.addEventListener('mousemove', (event) => {
+        cursor.style.left = `${event.clientX}px`;
+        cursor.style.top = `${event.clientY}px`;
+      });
+      document.querySelectorAll('a, button').forEach((item) => {
+        item.addEventListener('mouseenter', () => cursor.classList.add('active'));
+        item.addEventListener('mouseleave', () => cursor.classList.remove('active'));
+      });
+    </script>
+  </body>
+</html>
